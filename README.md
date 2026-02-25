@@ -1,45 +1,28 @@
-# Assignment #6: Course Database Assignment
+# University Course API
 
-A simple course catalog management API built with Express.js and SQLite.
+This project is an Express.js REST API integrated with a SQLite database.
 
-## Setup
+## Features
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
+- SQLite database (university.db)
+- Courses table with realistic data
+- Full CRUD operations
+- RESTful API structure
 
-2. Create database and tables:
-   ```bash
-   node database/setup.js
-   ```
+## Endpoints
 
-3. Seed database with sample data:
-   ```bash
-   node database/seed.js
-   ```
+GET /api/courses  
+GET /api/courses/:id  
+POST /api/courses  
+PUT /api/courses/:id  
+DELETE /api/courses/:id  
 
-4. Start the server:
-   ```bash
-   npm start
-   ```
+## How to Run
 
-## API Endpoints
+1. npm install
+2. node database/setup.js
+3. node database/seed.js
+4. node server.js
 
-- `GET /api/courses` - Get all courses
-- `GET /api/courses/:id` - Get course by ID
-- `POST /api/courses` - Create new course
-- `PUT /api/courses/:id` - Update course
-- `DELETE /api/courses/:id` - Delete course
-
-## File Structure
-
-```
-server.js
-database/
-├── setup.js
-├── seed.js
-└── university.db
-package.json
-README.md
-```
+Server runs on:
+http://localhost:3000
